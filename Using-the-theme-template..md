@@ -2,6 +2,8 @@
 There's a template provided that allows anyone that knows a bit a about `SCSS` to quickly generate a theme.
 This template does not style every single element of ProtonMail's UI and sticks to changing the `color` of elements rather than `position` or `font`. Feel free to extend and adapt this template to your needs.
 
+You can find the template on the `Themes` folder, it's called `theme_template.scss`.
+
 ## Creating a theme from the template.
 Sass was used to enable users and contributors to create themes without having to create a styling sheet from scratch. In order to create a theme it will require that at least you have [basic knowledge of how variables work in Sass](http://sass-lang.com/guide).
 
