@@ -20,7 +20,7 @@ Each variable applies to a certain area of the UI. The `$base` color changes the
 #### (Optional) Changing other variables.
 There is another set of variables available that will change elements that tend to fall out of the groups defined earlier. This could include content boxes, warnings, or elements that usually show up on the Settings part of the app. Feel free to experiment changing these if you are looking for a bit more customization (for adding more to the theme you can also extend the template, we'll get to this later).
 
-``` scss
+``` sass
 $text_color: #0d0d0d;
 $extra_color: #e6eaf0;
 $danger_color: #d62646;
