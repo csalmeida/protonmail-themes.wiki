@@ -30,7 +30,7 @@ $warning_color: #ffaa00;
 ```
 
 ### 2. Compiling the template from SASS into a CSS theme.
-The way you do this is entirely up to you. You could do it through the command line, perhaps you use [Atom](https://atom.io/) and a plugging to compile you `.scss` files into CSS as you write them. Use [Webpack](https://webpack.js.org/) or [Sassmeister](https://www.sassmeister.com/).
+The way you do this is entirely up to you. You could do it through the command line, perhaps you use [Atom](https://atom.io/) and a plugging to compile your `.scss` files into CSS as you write them. Use [Webpack](https://webpack.js.org/) or [Sassmeister](https://www.sassmeister.com/).
 
 Regardless of the way you choose to do this you should end up with a `theme_template.css` *not* `.scss`.
 
