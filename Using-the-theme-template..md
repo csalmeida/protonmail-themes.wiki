@@ -35,7 +35,7 @@ The way you do this is entirely up to you. You could do it through the command l
 Regardless of the way you choose to do this you should end up with a `theme_template.css` *not* `.scss`.
 
 ### 3. (Optional) Extending you theme.
-Editing the variables should create a decent theme. But you want to further and style as many elements as you like. Well you can! Just add the extra CSS to `theme_template.scss`. If you want to change the style of elements that already have been styled you can use the commented sections as a guide to find them:
+Editing the variables can create a decent theme but you might want to further develop it and style as many elements as you like. Well you can! Just add the extra CSS to `theme_template.scss`. If you want to change the style of elements that already have been styled you can use the commented sections as a guide to find them:
 
 ``` sass
 // ================================= \\
