@@ -1,40 +1,60 @@
-Once you for `protonmail-themes` you might want to setup the project. This streamlines the development of your themes by allowing `.scss` files to be *transpiled* individually or collectively.
+Once you for `protonmail-themes` you might want to setup the project. This streamlines the development of your themes by allowing `.scss` files to be *transpiled* collectively.
 
 # Initial setup
-This is possible by running a few npm scripts powered by [Webpack](https://webpack.js.org/), this requires [NodeJS](https://nodejs.org/en/) installed. After forking/cloning the repository run the following commands:
+This is possible by running a few npm scripts powered by [Gulp](https://gulpjs.com/), this requires [NodeJS](https://nodejs.org/en/) installed. After forking/cloning the repository run the following commands:
 ```
 cd protonmain-themes
 npm install
 ```
 Your dependencies should be installed in a few minutes.
 
-# Compiling a single theme
-A theme can be created from the theme template. by editing the `theme_template.scss` file. In order to do this edit the file and add your colors in, [you can use the wiki page on templates](https://github.com/csalmeida/protonmail-themes/wiki/Using-the-theme-template) to guide you. Once you're happy with your theme, setup a `.env` file if you haven't already. The scripts will look to this file for the template path and for a theme name when a single one is issued. Initially, your file should look similar to this:
-
+# Creating a theme
+Themes can be created in `/templates` and should be contained on a folder with the same name of the theme. For instance:
 ```
-THEME_NAME=theme_name_not_set
-TEMPLATE_PATH=templates
-MODE=development
-```
-
-This was taken out of `.example.env`. If you don't know what you're doing you can simply edit the name of your theme to one of your choice or if you would like to work on more than one theme at a time check the section below.
-
-You should now be ready to compile your theme and use it. You can do this by running the following command:
-```
-npm run theme-build
+/templates
+    /new_theme
+        /new_theme.scss
 ```
 
-This command looks for `theme_template.scss` on `/templates` and transpiles it into CSS on the `/themes` folder. In this case the theme would be named `theme_name_not_set.css`. You can then copy that code you your Protonmail account and use your theme.
-
-# Compiling multiple themes at once
-You can also compile multiple themes at once. Start by duplicating the `theme_template.scss` from the `/templates` folder as many times as the themes you plan to create. Then, rename the themes, each should have a unique name.
-
-Additionally, you should also create an `.env` file if you haven't already done so. Check the previous example or [the `.example.env` provided](https://github.com/csalmeida/protonmail-themes/blob/master/.example.env) in the repository. This will define the name of the folder to look for your templates. 
-
-This should be `/templates` by default and provided you have your brand new themes on this folder you can run the following command to compile them:
+After creating your theme folder and file, `new_theme.scss` should look similar to this snippet:
 ```
-npm run theme-build-all
+/*! =========================================== *
+ * Template THEME
+ * Version: 3.12.0
+ * Author: You name here
+ * Website: Your website here
+ * Tweets Your twitter handle
+ * =========================================== */
+
+// Change colors here and they will change everywhere.
+$base: #1C1C1C;
+$search: #000;
+$highlight: #2FBF71;
+$navigation: #fff;
+
+$text_color: #0d0d0d;
+$extra_color: #e6eaf0;
+$danger_color: #d62646;
+$warning_color: #ffaa00;
+
+@import '../styles';
+//other partials
 ```
-The script should create a `.css` file for each theme and store it on the `/themes` folder.
+
+The snippet assumes that only colors are going to be changed, however you can extend or edit further by making changes to `_styles.scss` or [adding your custom partials](https://sass-lang.com/guide). You can refer to [our guide on editing templates](https://github.com/csalmeida/protonmail-themes/wiki/Using-the-theme-template) for more information.
+
+# Compiling themes
+Once you've created one or multiple themes in the `/templates` folder they need to be compiled to CSS before being ready to use on ProtonMail. There are two helpful commands to compile themes:
+```
+*// Compiles themes as changes are made.*
+npm run watch
+
+*// Compiles all themes.*
+npm run build
+```
+
+The `watch` task will keep on the lookout for any new themes that are created or changes made to themes that are already present, while the `build` task will compile themes each time you run it. 
+
+
 
 If you have any questions please feel free to drop me an email!
