@@ -42,4 +42,4 @@ npm run build
 ```
 
 # Is there something missing?
-If your question wasn't addressed here please feel free to drop us line.
+If your question wasn't addressed here please feel free to drop us a line.
