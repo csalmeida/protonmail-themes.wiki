@@ -2,7 +2,7 @@ Once you for `protonmail-themes` you might want to setup the project. This strea
 
 # Initial setup
 This is possible by running a few npm scripts powered by [Gulp](https://gulpjs.com/), this requires [NodeJS](https://nodejs.org/en/) installed. After forking/cloning the repository run the following commands:
-```
+```bash
 cd protonmain-themes
 npm install
 ```
@@ -17,7 +17,7 @@ Themes can be created in `/templates` and should be contained on a folder with t
 ```
 
 After creating your theme folder and file, `new_theme.scss` should look similar to this snippet:
-```
+```scss
 /*! =========================================== *
  * Template THEME
  * Version: 3.12.0
