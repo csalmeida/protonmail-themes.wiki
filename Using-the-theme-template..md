@@ -10,7 +10,7 @@ Sass was used to enable users and contributors to create themes without having t
 ### 1. Setting color palette.
 Decide at least four colors you would like to use in your theme, then replace the `hex` values on the following variables:
 
-``` sass
+```scss
 $base: #1C1C1C;
 $search: #000;
 $highlight: #2FBF71;
@@ -22,7 +22,7 @@ Each variable applies to a certain area of the UI. The `$base` color changes the
 #### (Optional) Changing other variables.
 There is another set of variables available that will change elements that tend to fall out of the groups defined earlier. This could include content boxes, warnings, or elements that usually show up on the Settings part of the app. Feel free to experiment changing these if you are looking for a bit more customization (for adding more to the theme you can also extend the template, we'll get to this later).
 
-``` sass
+``` scss
 $text_color: #0d0d0d;
 $extra_color: #e6eaf0;
 $danger_color: #d62646;
@@ -37,7 +37,7 @@ Regardless of the way you choose to do this you should end up with a `theme_temp
 ### 3. (Optional) Extending you theme.
 Editing the variables can create a decent theme but you might want to further develop it and style as many elements as you like. Well you can! Just add the extra CSS to `theme_template.scss`. If you want to change the style of elements that already have been styled you can use the commented sections as a guide to find them:
 
-``` sass
+``` scss
 // ================================= \\
 // ========== HORIZONTAL =========== \\
 // ========== NAVIGATION =========== \\
